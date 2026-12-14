@@ -81660,5 +81660,12 @@
     "author": "Murat Ambarkutuk",
     "description": "View and edit GitLab issue boards from projects and groups, sync issues to notes, and see their links and dependencies. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "eroniki/obsidian-gitlab-boards"
+  },
+  {
+    "id": "mamekeynote",
+    "name": "MameKeyNote",
+    "author": "Mamekokwai",
+    "description": "Visualize, edit, and export keyboard shortcut maps with modifier layers, KLE custom layouts, and PNG output.",
+    "repo": "Mamekokwai/MameKeyNote"
   }
 ]
